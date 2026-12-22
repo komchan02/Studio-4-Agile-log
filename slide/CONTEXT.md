@@ -8,7 +8,10 @@ Last updated: 2026-12-23
   - **Client:** we ask a different group to build something for us (no details yet).
 
 ## Current step
-Present the project to the client with Canva slides, then ask for more information.
+Next client presentation: Wednesday 2026-12-23, 13:00.
+- Talk about features for 5 to 8 minutes with Canva slides
+- Then ask the client questions for about 10 minutes
+- After that, write down the answers and update this page and the requirements
 
 ## Product
 Try furniture at its real size in your room before you buy, find nearby shops that have it, and buy or sell used furniture.
@@ -28,4 +31,7 @@ Try furniture at its real size in your room before you buy, find nearby shops th
 | 2026-12-21 | Keep presentations short, avoid technical words, focus on features and leave time to ask the client |
 
 ## Not known yet
-Deadlines, grading rubric, who does what, sprint
+- Deadlines and grading rubric
+- Who does what
+- Sprint length and dates
+- Which tool the group should use to manage tasks (Lark or Jira)
