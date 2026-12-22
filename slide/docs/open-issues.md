@@ -1,16 +1,16 @@
 # Open issues
 
-## งานค้าง
-- [ ] จับคู่ user story กับ features แล้วดูว่าครอบคลุมทุก story ไหม
+## To do
+- [ ] Match user stories to features and check that every story is covered
 
-## Requirements ที่ต้องแก้
-- [ ] จำนวนในสไลด์ (45) ไม่ตรงกับเอกสาร (functional 39 รหัส, ว่าง 1)
-- [ ] FR-E5 และ FR-E6 (trade-in, ร้านตรวจของ) ขัดกับ peer-to-peer
-- [ ] FR-A1 ให้ login หลายแบบ แต่ scope จำกัด KKU email
-- [ ] ไม่มี requirement ของ top-view planner, การยืนยัน KKU email และ rating
-- [ ] ตารางคู่แข่งในสไลด์ของทีม: ช่อง visual search ของ Amazon และ Shopee, room planner ของ IKEA และ AR หลายชิ้นของ Wayfair ว่างอยู่ แต่มีข้อมูลว่ามีฟีเจอร์นี้
+## Requirements to fix
+- [ ] The number in the slides (45) does not match the document (39 functional IDs, 1 of them empty)
+- [ ] FR-E5 and FR-E6 (trade-in, shop inspection) conflict with peer-to-peer selling
+- [ ] FR-A1 allows several ways to log in, but the scope is KKU email only
+- [ ] No requirement covers the top-view planner, KKU email verification or ratings
+- [ ] Competitor table in the team's slides: these cells are blank, but we found sources saying the feature exists: photo search in Amazon and Shopee, room planning in IKEA, several items in one AR view in Wayfair
 
-## ต้องถาม client
-- [ ] ศิษย์เก่ายังซื้อขายได้ไหม
-- [ ] คนนอก KKU ซื้อได้ไหม
-- [ ] ให้ client จัดลำดับความสำคัญของ features
+## To ask the client
+- [ ] Can KKU graduates still buy and sell?
+- [ ] Can people outside KKU buy?
+- [ ] Which features matter most to the client?

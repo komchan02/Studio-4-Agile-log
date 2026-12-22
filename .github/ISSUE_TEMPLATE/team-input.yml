@@ -1,0 +1,49 @@
+name: Tell us what you know
+description: Share project information that is missing or wrong in this repo
+title: "[Info] "
+labels: ["team-input"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        One topic per form. Thai or English is fine.
+        **This page is public.** Do not write member names, phone numbers, emails, passwords or copied chat messages.
+  - type: dropdown
+    id: topic
+    attributes:
+      label: What is it about?
+      options:
+        - Client needs or feedback
+        - Lecturer comments or grading
+        - Deadlines or schedule
+        - Features or requirements
+        - Who does what
+        - Slides or documents
+        - Something else
+    validations:
+      required: true
+  - type: textarea
+    id: info
+    attributes:
+      label: What do you know?
+      placeholder: "Example: The client wants booking to mean booking a time to visit the shop."
+    validations:
+      required: true
+  - type: dropdown
+    id: source
+    attributes:
+      label: How do you know?
+      options:
+        - The client said it
+        - The lecturer said it
+        - It is in a document or slide
+        - Our group agreed on it
+        - It is my idea or my guess
+    validations:
+      required: true
+  - type: input
+    id: when
+    attributes:
+      label: When or where?
+      description: A date, a document name or a page number, if you have it
+      placeholder: "Example: 21 December, client meeting"

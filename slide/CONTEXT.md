@@ -1,30 +1,31 @@
 # Context
 
-อัปเดตล่าสุด: 2026-12-23
+Last updated: 2026-12-23
 
-## บทบาทของกลุ่ม
-- งานกลุ่ม 9 คน ทำสองบทบาทพร้อมกัน
-  - **Dev:** รับความต้องการจากกลุ่มที่เป็น client แล้วพัฒนา ESAN Furniture (focus ตอนนี้)
-  - **Client:** มอบหมายสิ่งที่อยากได้ให้อีกกลุ่มหนึ่งทำ (ยังไม่มีรายละเอียด)
+## Our group
+- 9 people, with two roles at the same time
+  - **Dev:** another group is our client. We take their needs and develop ESAN Furniture (current focus).
+  - **Client:** we ask a different group to build something for us (no details yet).
 
-## ขั้นตอนตอนนี้
-Present รายละเอียด project ให้ client ฟังด้วย Canva แล้วถามข้อมูลเพิ่ม
+## Current step
+Present the project to the client with Canva slides, then ask for more information.
 
 ## Product
-ลองวางเฟอร์นิเจอร์ขนาดจริงในห้องก่อนซื้อ หาร้านใกล้ที่มีของ และซื้อขายมือสอง
-- ผู้ใช้: นักศึกษาและบุคลากร KKU
-- ร้าน: เฉพาะขอนแก่น
-- App และ website มีฟังก์ชันเกือบเหมือนกัน
-- AR มีเฉพาะใน app; top-view room decorating มีเฉพาะบน website
-- Key features: AR และ top-view
+Try furniture at its real size in your room before you buy, find nearby shops that have it, and buy or sell used furniture.
+- Users: KKU students and staff
+- Shops: Khon Kaen only
+- The app and the website do almost the same things
+- AR (seeing furniture in your room through the phone camera) is only in the app
+- Top-view room decorating (planning the room from above) is only on the website
+- Key features: AR and top-view
 
 ## Decisions
-| วันที่ | เรื่อง |
+| Date | Decision |
 | --- | --- |
-| 2026-12-14 | จำกัดผู้ใช้ที่ KKU และร้านในขอนแก่น |
-| 2026-12-14 | แยก AR ไว้ใน app และ top-view ไว้บน website |
-| ก่อน 2026-12-23 | Client เลือกมือสองแบบ peer-to-peer (คนขายกันเอง ไม่ผ่านร้าน) |
-| 2026-12-21 | Present สั้น ไม่ใช้ศัพท์เทคนิค เน้น features และเหลือเวลาถาม client |
+| 2026-12-14 | Limit users to KKU and shops to Khon Kaen |
+| 2026-12-14 | Put AR in the app and top-view on the website |
+| Before 2026-12-23 | The client chose peer-to-peer for used furniture (people sell directly to each other, not through a shop) |
+| 2026-12-21 | Keep presentations short, avoid technical words, focus on features and leave time to ask the client |
 
-## ยังไม่รู้
-กำหนดส่ง, rubric, หน้าที่ของสมาชิก, sprint
+## Not known yet
+Deadlines, grading rubric, who does what, sprint

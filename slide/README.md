@@ -1,9 +1,10 @@
-# Studio 4 / Agile project log
+# Slides: client presentation
 
-บันทึกความคืบหน้าและการตัดสินใจของ project **ESAN Furniture** (งานกลุ่มในวิชาเรียน)
+Everything prepared for presenting **ESAN Furniture** to the client.
 
-- [CONTEXT.md](CONTEXT.md): สถานะและข้อตกลงล่าสุด อ่านไฟล์นี้ก่อน
-- [docs/open-issues.md](docs/open-issues.md): จุดที่ยังต้องแก้หรือถามเพิ่ม
-- [log/](log/): บันทึกตามวันที่
+- [CONTEXT.md](CONTEXT.md): current status and what we have agreed. Read this first.
+- [docs/open-issues.md](docs/open-issues.md): what still needs fixing or asking
+- [log/](log/): what was done, by date
+- [assets/](assets/): example pictures used in the slides
 
-Repo นี้เป็น public จึงไม่เก็บชื่อสมาชิก ข้อความแชต โน้ตต้นฉบับ ไฟล์ lecture หรือรหัสใดๆ
+Back to the [main page](../README.md).
